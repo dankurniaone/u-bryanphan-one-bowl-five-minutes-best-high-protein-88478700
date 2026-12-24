@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Microwave sliced ripe banana + 16g peanut butter in one bowl, 40s. "
-    "Add 200g cold Greek yogurt, 15g salted peanuts, cinnamon, honey. "
-    "Warm, creamy, crunchy, ~28g protein in 3 min."
+    "Warm banana-peanut sauce over cold yogurt: microwave ripe banana + "
+    "1 tbsp peanut butter till glossy, add 200g Greek yogurt, salted "
+    "peanuts, cinnamon, honey. ~28g protein, 3 min."
 )
 
 
