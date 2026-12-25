@@ -4,6 +4,6 @@
 [![make.fun rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/dankurniaone/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/rank.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
 [![make.fun reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/dankurniaone/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/reward.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
 
-A warm peanut butter banana bowl with cold Greek yogurt, salted peanuts, cinnamon and honey. It takes about three minutes and lands near 28g protein.
+Instant noodles tossed in a glossy peanut, soy, lime and chili sauce loosened with hot noodle water, with leftover chicken, cucumber and peanuts on top. Five minutes, about 48g protein, and it eats like a proper meal.
 
 Run it with `python3 main.py`. The program writes the entry to `entry.txt` in the output directory.
