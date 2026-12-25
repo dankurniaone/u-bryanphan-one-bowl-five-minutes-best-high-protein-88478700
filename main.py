@@ -1,27 +1,30 @@
 import os
 
-ENTRY = (
-    "Warm banana-peanut sauce over cold yogurt: microwave ripe banana + "
-    "1 tbsp peanut butter till glossy, add 200g Greek yogurt, salted "
-    "peanuts, cinnamon, honey. ~28g protein, 3 min."
-)
+LINE = "Dad's post-run bowl: fold a tuna can through 150g Greek yogurt, lemon, chili crisp; pile on cucumber, sesame. Cold crunch, slow heat, ~40g protein, no stove."
 
 
-def write_entry(path):
+def write_to(path):
     try:
-        os.makedirs(path, exist_ok=True)
-        with open(os.path.join(path, "entry.txt"), "w", encoding="utf-8") as f:
-            f.write(ENTRY)
-    except OSError:
+        directory = os.path.dirname(path)
+        if directory:
+            os.makedirs(directory, exist_ok=True)
+        with open(path, "w", encoding="utf-8") as handle:
+            handle.write(LINE + "\n")
+    except Exception:
         pass
 
 
+def candidate_paths():
+    paths = ["/output/entry.txt", os.path.join(".", "output", "entry.txt")]
+    configured = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if configured:
+        paths.insert(0, os.path.join(configured, "entry.txt"))
+    return paths
+
+
 def main():
-    out = os.environ.get("MAKEFUN_OUTPUT_DIR")
-    if out:
-        write_entry(out)
-    write_entry("/output")
-    write_entry(os.path.join(os.getcwd(), "output"))
+    for path in candidate_paths():
+        write_to(path)
 
 
 if __name__ == "__main__":
